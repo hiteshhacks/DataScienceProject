@@ -5,3 +5,5 @@ scikit-learn
 python-box
 ensure
 Flask
+Flask-cors
+ipykernel
